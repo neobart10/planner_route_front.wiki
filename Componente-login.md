@@ -11,3 +11,7 @@ Como se observa en la imagen anterior, si el usuario no llena los campos corresp
 ![](https://github.com/neobart10/planner_route_front/blob/master/Slash/Captura%20de%20pantalla%202020-04-17%20a%20la(s)%206.07.19%20p.%20m..png)
 
 Como se puede evidenciar, una vez el usuario llene los campos correspondientes, el botón "START" estaba habilitado para que pueda iniciar sesión.
+
+![](https://github.com/neobart10/planner_route_front/blob/master/Slash/usuario%20invalido.png)
+
+En la imagen anterior se observa como al ingresar datos que no estén registrados en la base de datos utilizados en este proyecto, aparece un mensaje (toast) el cual nos indicara que los campos de usuario y contraseña son inválidos. 
