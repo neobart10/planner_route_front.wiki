@@ -1,6 +1,7 @@
 
-# PARCIAL 1 DESARROLLO WEB
-### Grupo : Ingrid Gómez, Jovi Rodriguez, Wilson Sanchez
+# PROYECTO DESARROLLO WEB
+### Proyecto: My Route Plan
+### Grupo : Ingrid Gómez, Alejandra Sanchez, Dixon Medina, Andres Garcia, Jonatan Jimenez
 ***
 Formulario de Registro
 ***
