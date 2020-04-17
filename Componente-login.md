@@ -8,4 +8,6 @@ En este componente encontraremos el fogueo donde cada usuario tendrá que inicia
 
 Como se observa en la imagen anterior, si el usuario no llena los campos correspondientes, primero no se habilitara el botón "START", y segundo, como se observa, se mostrara en el campo correspondiente, el mensaje que indique que dicho campo debe ser ocupado.
 
+![](https://github.com/neobart10/planner_route_front/blob/master/Slash/Captura%20de%20pantalla%202020-04-17%20a%20la(s)%206.07.19%20p.%20m..png)
 
+Como se puede evidenciar, una vez el usuario llene los campos correspondientes, el botón "START" estaba habilitado para que pueda iniciar sesión.
