@@ -15,3 +15,8 @@ Como se puede evidenciar, una vez el usuario llene los campos correspondientes, 
 ![](https://github.com/neobart10/planner_route_front/blob/master/Slash/usuario%20invalido.png)
 
 En la imagen anterior se observa como al ingresar datos que no estén registrados en la base de datos utilizados en este proyecto, aparece un mensaje (toast) el cual nos indicara que los campos de usuario y contraseña son inválidos. 
+
+
+![](https://github.com/neobart10/planner_route_front/blob/master/Slash/Usuario%20valido.png)
+
+Al ingresar los datos correctos y presionar en el botón "START" nos aparecerá un mensaje, el cual indica que el usuario se ha logueado de manera correcta, mientras la aplicación lleva al usuario logueado al componente de rutas.
