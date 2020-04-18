@@ -1,10 +1,10 @@
 # PROYECTO DESARROLLO WEB
 ### Proyecto: My Route Plan
-### Grupo : Ingrid Gómez, Alejandra Sanchez, Dixon Medina, Andres Garcia, Jonatan Jimenez
+### Grupo :Jonatan Jimenez, Ingrid Gómez, Alejandra Sanchez, Dixon Medina, Andres Garcia
 ***
-Formulario de edicion de usuario
+Formulario de edición de usuario
 ***
-
+![](https://github.com/neobart10/planner_route_front/blob/master/Slash/vista 1.png)
 ***
 En este componente veremos el usuario ya activo en la app y se usara para modificar los datos des usuario ya existente como podemos ver inicialmente en la pantalla no se permite modificar el nombre de usuario ya que es único y los demás campos aparecen disponibles para realizar los cambios
 ***
