@@ -1,4 +1,4 @@
-![](https://github.com/neobart10/planner_route_front/blob/master/IMAGENES/login.png)
+![](https://github.com/neobart10/planner_route_front/blob/master/IMAGENES/login.jpg)
 
 
 
