@@ -1,0 +1,1 @@
+en este componente encontraremos la opción de planear nuestro viaje en este podemos ver 
